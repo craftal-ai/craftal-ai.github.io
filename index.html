@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Craftal — The Product-System Workbench</title>
+  <meta name="description" content="Craftal turns product intent into an inspectable system model your team can map, review, simulate, and hand off before implementation.">
+  <link rel="canonical" href="https://craftal.ai/">
+  <meta property="og:title" content="Craftal — The Product-System Workbench">
+  <meta property="og:description" content="Turn intent, research, and requirements into structured systems your team can see, test, and trust.">
+  <meta property="og:image" content="https://craftal.ai/public/og-craftal.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://craftal.ai/">
+  <link rel="icon" type="image/svg+xml" href="public/craftal-logo-dark.svg">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="site-shell">
+
+  <!-- ============ NAV ============ -->
+  <header class="site-nav" id="site-nav">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="#top" aria-label="Craftal home">
+        <img class="site-nav__logo" src="public/craftal-logo-dark.svg" alt="Craftal" width="103" height="24">
+      </a>
+      <nav class="site-nav__links" id="site-nav-links" aria-label="Primary">
+        <a class="site-nav__link" href="#model">The Model</a>
+        <a class="site-nav__link" href="#modules">Modules</a>
+        <a class="site-nav__link" href="#demo">Demo</a>
+        <a class="site-nav__link" href="#trust">Trust</a>
+        <a class="site-nav__cta site-nav__cta--mobile" href="mailto:hello@craftal.app?subject=Design%20partner" data-modal="modal-partner">Become a design partner</a>
+      </nav>
+      <a class="site-nav__cta" href="mailto:hello@craftal.app?subject=Design%20partner" data-modal="modal-partner">Become a design partner</a>
+      <button class="site-nav__toggle" id="site-nav-toggle" aria-expanded="false" aria-controls="site-nav-links" aria-label="Toggle navigation">
+        <span class="site-nav__toggle-bar"></span>
+        <span class="site-nav__toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ 1. HERO (vision) ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <h1 class="hero__title" id="hero-title">An operating system for intelligent organizations.</h1>
+        <div class="hero__actions">
+          <a class="button button--primary" href="mailto:hello@craftal.app?subject=Design%20partner" data-modal="modal-partner">Become a design partner</a>
+          <a class="button button--ghost" href="mailto:hello@craftal.app?subject=Craftal%20waitlist" data-modal="modal-waitlist">Get on the waitlist</a>
+        </div>
+      </div>
+
+      <figure class="hero__shot">
+        <img class="hero__shot-img"
+             src="public/craftal-studio-dark-1680.webp"
+             srcset="public/craftal-studio-dark-1680.webp 1680w, public/craftal-studio-dark-3360.webp 3360w"
+             sizes="(min-width: 1900px) 1800px, 100vw"
+             alt="Craftal Studio, dark theme: a business's work as eight connected steps, each marked as supported by its sources, with one review step selected and its goal, ATOS elements and cited evidence open in a side panel"
+             width="3360" height="2160" fetchpriority="high">
+      </figure>
+    </section>
+
+    <!-- ============ 2. PROBLEM ============ -->
+    <section class="problem-band" id="problem">
+      <div class="problem-band__inner">
+        <header class="section-head reveal">
+          <p class="section-head__kicker">The problem</p>
+          <h2 class="section-head__title">Product truth is fragmented</h2>
+          <p class="section-head__lede">
+            Requirements live in docs. Flows live in whiteboards. Logic lives in tickets, prompts, and
+            people's heads. Each artifact describes part of the same system — and none of them can verify
+            the others. Teams build from fragments and discover the gaps in production.
+          </p>
+        </header>
+        <figure class="problem-band__figure reveal">
+          <img class="problem-band__img" src="public/diagram-craftal-01-1280.webp"
+               alt="Diagram of docs, wireframes, designs, tickets, spreadsheets, whiteboards, and tribal knowledge feeding a cross-functional team, producing an incomplete product workflow with missing dependencies and hidden risk"
+               width="1280" height="761" loading="lazy">
+          <figcaption class="problem-band__caption">Seven sources of partial truth. Zero that can check each other.</figcaption>
+        </figure>
+        <ul class="problem-band__costs reveal">
+          <li class="problem-band__cost"><strong>Late discovery.</strong> Missing dependencies surface mid-build, not mid-review.</li>
+          <li class="problem-band__cost"><strong>Translation tax.</strong> Every handoff re-interprets intent instead of inheriting it.</li>
+          <li class="problem-band__cost"><strong>Unverifiable AI.</strong> Agent output lands as more disconnected artifacts, not checked structure.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 3. THE SHIFT ============ -->
+    <section class="system-map" id="model">
+      <div class="system-map__inner">
+        <header class="section-head reveal">
+          <p class="section-head__kicker">The shift</p>
+          <h2 class="section-head__title">One authoritative model</h2>
+          <p class="section-head__lede">
+            Craftal maintains a single authoritative model, the CWM. Maps,
+            diagnostics, agent traces, simulations, and handoff artifacts are views of that one model, kept in
+            sync. Change the model and every view updates; no view can drift into its own truth.
+          </p>
+        </header>
+        <ol class="pipeline reveal" id="pipeline">
+          <li class="pipeline__stage" data-stage="0">
+            <span class="pipeline__badge tag tag--human">human</span>
+            <h3 class="pipeline__name">Strategic Intent</h3>
+            <p class="pipeline__desc">Goals, constraints, and context — captured as structure, not prose.</p>
+          </li>
+          <li class="pipeline__stage" data-stage="1">
+            <span class="pipeline__badge tag tag--user">sources</span>
+            <h3 class="pipeline__name">Evidence</h3>
+            <p class="pipeline__desc">Research, documents, and domain rules banked and cited.</p>
+          </li>
+          <li class="pipeline__stage" data-stage="2">
+            <span class="pipeline__badge tag tag--agent">agent</span>
+            <h3 class="pipeline__name">Draft CWM</h3>
+            <p class="pipeline__desc">Agents propose the ATOS elements and their dependencies.</p>
+          </li>
+          <li class="pipeline__stage" data-stage="3">
+            <span class="pipeline__badge tag tag--human">gate</span>
+            <h3 class="pipeline__name">Review</h3>
+            <p class="pipeline__desc">Humans inspect drafts against evidence and diagnostics.</p>
+          </li>
+          <li class="pipeline__stage" data-stage="4">
+            <span class="pipeline__badge tag tag--accept">accepted</span>
+            <h3 class="pipeline__name">Accepted CWM</h3>
+            <p class="pipeline__desc">A person approves the reviewed model, and it becomes the team's reference.</p>
+          </li>
+          <li class="pipeline__stage" data-stage="5">
+            <span class="pipeline__badge tag tag--system">system</span>
+            <h3 class="pipeline__name">Projections</h3>
+            <p class="pipeline__desc">Maps, specs, simulations, and handoff artifacts — all traceable to the model.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 4. MODULES ============ -->
+    <section class="module-strip" id="modules">
+      <div class="module-strip__inner">
+        <header class="section-head reveal">
+          <p class="section-head__kicker">The workbench</p>
+          <h2 class="section-head__title">More than a feature list, a product system</h2>
+        </header>
+
+        <article class="module reveal">
+          <div class="module__copy">
+            <h3 class="module__title">Strategic Intent Intake</h3>
+            <p class="module__desc">Start from what you actually mean. Craftal captures goals, audience, constraints, and success criteria as structured intent that everything downstream can trace back to.</p>
+            <ul class="module__points">
+              <li class="module__point">Intent captured as reviewable structure, not a lost kickoff doc</li>
+              <li class="module__point">Readiness checks before generation begins</li>
+              <li class="module__point">Every model element links back to the intent that justified it</li>
+            </ul>
+          </div>
+          <div class="module__media">
+            <div class="mini-mock" aria-label="Strategic intent intake panel mockup">
+              <div class="mini-mock__head"><span class="mini-mock__title">New product system</span><span class="tag tag--human">intent</span></div>
+              <div class="mini-mock__row"><span class="mini-mock__field">Goal</span><span class="mini-mock__value">48-hour claims decisions, audit-safe</span></div>
+              <div class="mini-mock__row"><span class="mini-mock__field">Audience</span><span class="mini-mock__value">Claims ops · Adjusters · Compliance</span></div>
+              <div class="mini-mock__row"><span class="mini-mock__field">Constraints</span><span class="mini-mock__value">Dual review over $25k · Reg holds v2.1</span></div>
+              <div class="mini-mock__row"><span class="mini-mock__field">Readiness</span><span class="mini-mock__value mini-mock__value--ok">4 sources banked · ready to draft</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="module module--flip reveal">
+          <div class="module__copy">
+            <h3 class="module__title">Agent Mission Control</h3>
+            <p class="module__desc">Every agent involved in drafting and validating the model is visible: current task, reasoning steps with timestamps, and produced outputs. AI work you can audit, not vibes you have to trust.</p>
+            <ul class="module__points">
+              <li class="module__point">Per-agent reasoning trace with timestamps</li>
+              <li class="module__point">Outputs tied to the model elements they produced</li>
+              <li class="module__point">Clear active / idle / completed status at a glance</li>
+            </ul>
+          </div>
+          <div class="module__media">
+            <img class="module__img" src="public/craftal-04-1280.webp" alt="Craftal Agent Mission Control: cards for Research Agent, UX Architect Agent, Workflow Generator, and Spec Validator showing reasoning steps and outputs" width="1280" height="825" loading="lazy">
+          </div>
+        </article>
+
+        <article class="module reveal">
+          <div class="module__copy">
+            <h3 class="module__title">Product Simulation</h3>
+            <p class="module__desc">Step through the workflow before anyone builds it. Play, pause, and step through the ATOS model; watch it change, and catch broken logic while it's still cheap to fix.</p>
+            <ul class="module__points">
+              <li class="module__point">Sequential step-through with live ATOS status</li>
+              <li class="module__point">Jump from any simulated step into the System Map</li>
+              <li class="module__point">Validate flow logic with stakeholders, not with sprints</li>
+            </ul>
+          </div>
+          <div class="module__media">
+            <img class="module__img" src="public/craftal-06-1280.webp" alt="Craftal Product Simulation: ATOS elements stepping from processing to completed, with play, step, and reset controls" width="1280" height="825" loading="lazy">
+          </div>
+        </article>
+
+        <article class="module module--flip reveal">
+          <div class="module__copy">
+            <h3 class="module__title">Accepted Handoff</h3>
+            <p class="module__desc">When review passes, the accepted model becomes the contract: scoped structure, resolved dependencies, and cited evidence, packaged for the team that builds it.</p>
+            <ul class="module__points">
+              <li class="module__point">Handoff generated from the accepted model, not from memory</li>
+              <li class="module__point">Every claim in the handoff traces to evidence and review</li>
+              <li class="module__point">Downstream work stays in step with the model as it changes</li>
+            </ul>
+          </div>
+          <div class="module__media">
+            <div class="mini-mock" aria-label="Accepted handoff summary mockup">
+              <div class="mini-mock__head"><span class="mini-mock__title">Meridian Claims Fast-Track</span><span class="tag tag--accept">accepted</span></div>
+              <div class="mini-mock__row"><span class="mini-mock__field">Scope</span><span class="mini-mock__value">2 A · 5 T · 11 O</span></div>
+              <div class="mini-mock__row"><span class="mini-mock__field">Review</span><span class="mini-mock__value mini-mock__value--ok">Passed — 2 findings resolved</span></div>
+              <div class="mini-mock__row"><span class="mini-mock__field">Evidence</span><span class="mini-mock__value">4 sources · 9 citations</span></div>
+              <div class="mini-mock__row"><span class="mini-mock__field">Artifacts</span><span class="mini-mock__value">Spec · Map export · Simulation record</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 5. DEEP DEMO BAND ============ -->
+    <section class="proof-band" id="demo">
+      <div class="proof-band__inner">
+        <header class="section-head reveal">
+          <p class="section-head__kicker">Watch one brief become a system</p>
+          <h2 class="section-head__title">From messy intent to reviewable structure</h2>
+          <p class="section-head__lede">
+            An illustrative, fictional brief — <em>“Meridian Insurance wants claims decided in 48 hours instead of 9 days”</em> —
+            walked through the model. Every tab is a different lens on the same structure.
+          </p>
+        </header>
+
+        <div class="demo reveal" id="demo-widget">
+          <div class="demo__tabs" role="tablist" aria-label="Demo views">
+            <button class="demo__tab demo__tab--active" role="tab" aria-selected="true" aria-controls="demo-panel-structure" id="demo-tab-structure" data-panel="structure">Structure</button>
+            <button class="demo__tab" role="tab" aria-selected="false" aria-controls="demo-panel-states" id="demo-tab-states" data-panel="states" tabindex="-1">Business states</button>
+            <button class="demo__tab" role="tab" aria-selected="false" aria-controls="demo-panel-deps" id="demo-tab-deps" data-panel="deps" tabindex="-1">Dependencies</button>
+            <button class="demo__tab" role="tab" aria-selected="false" aria-controls="demo-panel-diag" id="demo-tab-diag" data-panel="diag" tabindex="-1">Diagnostics</button>
+            <button class="demo__tab" role="tab" aria-selected="false" aria-controls="demo-panel-sim" id="demo-tab-sim" data-panel="sim" tabindex="-1">Simulation</button>
+            <button class="demo__tab" role="tab" aria-selected="false" aria-controls="demo-panel-review" id="demo-tab-review" data-panel="review" tabindex="-1">Review gate</button>
+          </div>
+
+          <div class="demo__stage">
+            <!-- Structure -->
+            <div class="demo__panel demo__panel--active" role="tabpanel" id="demo-panel-structure" aria-labelledby="demo-tab-structure">
+              <div class="demo-tree">
+                <div class="demo-tree__group"><span class="tag tag--system">K4</span> Claims Intake &amp; Triage
+                  <ul class="demo-tree__items">
+                    <li class="demo-tree__item"><span class="demo-tree__id">R18</span> Capture claim &amp; documents <span class="tag tag--user">user</span><span class="demo-tree__count">3 V</span></li>
+                    <li class="demo-tree__item"><span class="demo-tree__id">R05</span> Verify coverage &amp; policy state <span class="tag tag--system">system</span><span class="demo-tree__count">2 V</span></li>
+                    <li class="demo-tree__item"><span class="demo-tree__id">R27</span> Risk &amp; fraud scoring <span class="tag tag--agent">agent</span><span class="demo-tree__count">2 V</span></li>
+                  </ul>
+                </div>
+                <div class="demo-tree__group"><span class="tag tag--system">M7</span> Decision &amp; Settlement
+                  <ul class="demo-tree__items">
+                    <li class="demo-tree__item"><span class="demo-tree__id">R11</span> Fast-track decision <span class="tag tag--agent">agent</span><span class="demo-tree__count">2 V</span></li>
+                    <li class="demo-tree__item"><span class="demo-tree__id">R40</span> Escalated human review <span class="tag tag--human">human</span><span class="demo-tree__count">2 V</span></li>
+                  </ul>
+                </div>
+              </div>
+              <p class="demo__note">The brief became 2 K, 5 R and 11 V — each with an actor, inputs, and outputs.</p>
+            </div>
+
+            <!-- Business states -->
+            <div class="demo__panel" role="tabpanel" id="demo-panel-states" aria-labelledby="demo-tab-states" hidden>
+              <div class="demo-states">
+                <div class="demo-state"><h4 class="demo-state__name">Claim</h4><p class="demo-state__flow">draft → submitted → verified → scored → decided → settled</p><p class="demo-state__note">Batch K4 · 6 stages · 8 marks</p></div>
+                <div class="demo-state"><h4 class="demo-state__name">Policy</h4><p class="demo-state__flow">active → under-review → held</p><p class="demo-state__note">Lane R05 · archived quarterly</p></div>
+                <div class="demo-state"><h4 class="demo-state__name">Risk profile</h4><p class="demo-state__flow">unscored → scored → flagged</p><p class="demo-state__note">Lane R27 · tagged R11, R40</p></div>
+              </div>
+              <p class="demo__note">Each business state is shown as a simple progression, from first step to final outcome.</p>
+            </div>
+
+            <!-- Dependencies -->
+            <div class="demo__panel" role="tabpanel" id="demo-panel-deps" aria-labelledby="demo-tab-deps" hidden>
+              <ul class="demo-deps">
+                <li class="demo-dep"><span class="demo-dep__from">Regulatory hold rules v2.1</span><span class="demo-dep__arrow" aria-hidden="true">→</span><span class="demo-dep__to">R05 Verify coverage</span><span class="tag tag--info">alpha</span></li>
+                <li class="demo-dep"><span class="demo-dep__from">Fraud triage heuristics</span><span class="demo-dep__arrow" aria-hidden="true">→</span><span class="demo-dep__to">R27 Risk scoring</span><span class="tag tag--info">delta</span></li>
+                <li class="demo-dep"><span class="demo-dep__from">Risk profile</span><span class="demo-dep__arrow" aria-hidden="true">→</span><span class="demo-dep__to">R11 Fast-track decision</span><span class="tag tag--system">sigma</span></li>
+                <li class="demo-dep"><span class="demo-dep__from">Payout threshold policy</span><span class="demo-dep__arrow" aria-hidden="true">→</span><span class="demo-dep__to">R40 Escalated review</span><span class="tag tag--info">alpha</span></li>
+              </ul>
+              <p class="demo__note">Business rules sit next to the work they shape, so a stale rule is easy to spot.</p>
+            </div>
+
+            <!-- Diagnostics -->
+            <div class="demo__panel" role="tabpanel" id="demo-panel-diag" aria-labelledby="demo-tab-diag" hidden>
+              <ul class="demo-diags">
+                <li class="demo-diag demo-diag--warn"><span class="demo-diag__dot"></span><div><strong>Missing dual-review path.</strong> Payouts over $25k reach settlement without a second reviewer. Suggested fix: add a second reviewer.</div></li>
+                <li class="demo-diag demo-diag--info"><span class="demo-diag__dot"></span><div><strong>Medium-confidence heuristic.</strong> Fraud scoring cites a source last updated 14 months ago.</div></li>
+                <li class="demo-diag demo-diag--ok"><span class="demo-diag__dot"></span><div><strong>Coverage complete.</strong> All 11 V have actors, inputs, and outputs assigned.</div></li>
+              </ul>
+              <p class="demo__note">Diagnostics expose uncertainty and gaps before review — the model tells you where not to trust it yet.</p>
+            </div>
+
+            <!-- Simulation -->
+            <div class="demo__panel" role="tabpanel" id="demo-panel-sim" aria-labelledby="demo-tab-sim" hidden>
+              <ol class="demo-sim" id="demo-sim">
+                <li class="demo-sim__step" data-sim="0"><span class="demo-sim__marker"></span><span class="demo-sim__name">R18 Capture claim &amp; documents</span><span class="demo-sim__state">pending</span></li>
+                <li class="demo-sim__step" data-sim="1"><span class="demo-sim__marker"></span><span class="demo-sim__name">R05 Verify coverage &amp; policy state</span><span class="demo-sim__state">pending</span></li>
+                <li class="demo-sim__step" data-sim="2"><span class="demo-sim__marker"></span><span class="demo-sim__name">R27 Risk &amp; fraud scoring</span><span class="demo-sim__state">pending</span></li>
+                <li class="demo-sim__step" data-sim="3"><span class="demo-sim__marker"></span><span class="demo-sim__name">R11 Fast-track decision</span><span class="demo-sim__state">pending</span></li>
+                <li class="demo-sim__step" data-sim="4"><span class="demo-sim__marker"></span><span class="demo-sim__name">R40 Escalated human review</span><span class="demo-sim__state">pending</span></li>
+              </ol>
+              <div class="demo-sim__controls">
+                <button class="button button--small" id="demo-sim-play">Play</button>
+                <button class="button button--small button--ghost" id="demo-sim-step">Step</button>
+                <button class="button button--small button--ghost" id="demo-sim-reset">Reset</button>
+              </div>
+              <p class="demo__note">Step-through simulation validates the flow logic before engineering commits to it.</p>
+            </div>
+
+            <!-- Review gate -->
+            <div class="demo__panel" role="tabpanel" id="demo-panel-review" aria-labelledby="demo-tab-review" hidden>
+              <div class="demo-review">
+                <div class="demo-review__item"><span class="tag tag--draft">draft</span><p>Generated model held in draft — 2 findings open.</p></div>
+                <div class="demo-review__item"><span class="tag tag--human">human</span><p>Reviewer resolves the dual-review gap, accepts the fraud caveat with a note.</p></div>
+                <div class="demo-review__item demo-review__item--accepted"><span class="tag tag--accept">accepted</span><p>Model promoted to accepted QRM. Sign-off stamped on sheet 4B. Handoff generated.</p></div>
+              </div>
+              <p class="demo__note">Nothing generated becomes truth until a human with authority says so — that's the gate, by design.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. WHY IT MATTERS ============ -->
+    <section class="why-band" id="why">
+      <div class="why-band__inner">
+        <header class="section-head reveal">
+          <p class="section-head__kicker">Why it matters</p>
+          <h2 class="section-head__title">The same model, a different win for every seat</h2>
+        </header>
+        <div class="why-band__grid">
+          <article class="why-card reveal">
+            <h3 class="why-card__role">Product managers</h3>
+            <p class="why-card__text">Inspect real scope — ATOS elements and dependencies — before the team commits. Fewer discovered-in-sprint surprises.</p>
+          </article>
+          <article class="why-card reveal">
+            <h3 class="why-card__role">Designers</h3>
+            <p class="why-card__text">See the system behind the screens: which flows exist, what they carry, and what each surface must actually handle.</p>
+          </article>
+          <article class="why-card reveal">
+            <h3 class="why-card__role">Engineers</h3>
+            <p class="why-card__text">Requirements arrive as inspectable ATOS structure with actors and boundaries — a contract, not an interpretation exercise.</p>
+          </article>
+          <article class="why-card reveal">
+            <h3 class="why-card__role">Stakeholders</h3>
+            <p class="why-card__text">Review complexity through maps and simulations instead of specs and JSON. Understand the system without reading the machinery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. TRUST & BOUNDARIES ============ -->
+    <section class="trust-panel" id="trust">
+      <div class="trust-panel__inner">
+        <header class="section-head reveal">
+          <p class="section-head__kicker">Trust &amp; boundaries</p>
+          <h2 class="section-head__title">AI with visible reasoning boundaries</h2>
+          <p class="section-head__lede">Craftal is built on a simple stance: generated work is a proposal, never an authority.</p>
+        </header>
+        <ul class="trust-panel__list">
+          <li class="trust-item reveal"><span class="trust-item__num">01</span><div><h3 class="trust-item__title">Drafts are not product truth</h3><p class="trust-item__text">Everything agents generate stays in a draft state, visibly separated from accepted structure.</p></div></li>
+          <li class="trust-item reveal"><span class="trust-item__num">02</span><div><h3 class="trust-item__title">Human review is required</h3><p class="trust-item__text">Promotion from draft to accepted passes through an explicit human review and authority gate.</p></div></li>
+          <li class="trust-item reveal"><span class="trust-item__num">03</span><div><h3 class="trust-item__title">Evidence is tracked</h3><p class="trust-item__text">Model elements cite the sources they came from, so review means checking, not guessing.</p></div></li>
+          <li class="trust-item reveal"><span class="trust-item__num">04</span><div><h3 class="trust-item__title">People stay in control</h3><p class="trust-item__text">AI can propose changes, but only a person can approve them. Every approval is on record.</p></div></li>
+          <li class="trust-item reveal"><span class="trust-item__num">05</span><div><h3 class="trust-item__title">Diagnostics expose uncertainty</h3><p class="trust-item__text">Confidence, gaps, and readiness are surfaced as first-class signals — the model tells you where it's weak.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 8. CTA ============ -->
+    <section class="partner-band" id="partner">
+      <div class="partner-band__inner reveal">
+        <p class="section-head__kicker">Early access</p>
+        <h2 class="partner-band__title">Building something genuinely complex?</h2>
+        <p class="partner-band__lede">
+          Craftal is in active development with design partners. If your team wrestles with complex,
+          multi-actor product workflows — regulated flows, agentic systems, operational platforms —
+          we want to model your hardest system with you.
+        </p>
+        <div class="partner-band__actions">
+          <a class="button button--primary" href="mailto:hello@craftal.app?subject=Design%20partner" data-modal="modal-partner">Become a design partner</a>
+          <a class="button button--ghost" href="mailto:hello@craftal.app?subject=Craftal%20waitlist" data-modal="modal-waitlist">Get on the waitlist</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <img class="site-footer__logo" src="public/craftal-logo-dark.svg" alt="Craftal" width="90" height="21">
+      </div>
+      <p class="site-footer__line">Product-system intelligence &amp; workflow architecture.</p>
+      <p class="site-footer__legal">© 2026 Craftal. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============ MODALS ============ -->
+  <dialog class="modal" id="modal-partner" aria-labelledby="modal-partner-title" aria-describedby="modal-partner-desc">
+    <button class="modal__close" type="button" data-modal-close aria-label="Close">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal__body" data-modal-body>
+      <p class="section-head__kicker">Design partners</p>
+      <h2 class="modal__title" id="modal-partner-title">Become a design partner</h2>
+      <p class="modal__desc" id="modal-partner-desc">Tell us about your team and the work you want to model. We reply to every request personally.</p>
+      <form class="modal__form" data-form="partner" action="https://formspree.io/f/xeakepqn" method="POST" novalidate>
+        <div class="modal__row">
+          <div class="field">
+            <label class="field__label" for="p-name">Name <span class="field__req" aria-hidden="true">*</span></label>
+            <input class="field__input" id="p-name" name="name" type="text" autocomplete="name" required>
+            <p class="field__error" id="p-name-error" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="p-email">Work email <span class="field__req" aria-hidden="true">*</span></label>
+            <input class="field__input" id="p-email" name="email" type="email" autocomplete="email" required>
+            <p class="field__error" id="p-email-error" hidden></p>
+          </div>
+        </div>
+        <div class="modal__row">
+          <div class="field">
+            <label class="field__label" for="p-company">Company <span class="field__req" aria-hidden="true">*</span></label>
+            <input class="field__input" id="p-company" name="company" type="text" autocomplete="organization" required>
+            <p class="field__error" id="p-company-error" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="p-role">Role <span class="field__opt">(optional)</span></label>
+            <input class="field__input" id="p-role" name="role" type="text" autocomplete="organization-title">
+            <p class="field__error" id="p-role-error" hidden></p>
+          </div>
+        </div>
+          <div class="field">
+            <label class="field__label" for="p-type">Your company <span class="field__req" aria-hidden="true">*</span></label>
+            <select class="field__input field__select" id="p-type" name="company_type" required>
+              <option value="">Choose one</option>
+              <option>AI implementation or consulting firm</option>
+              <option>AI-native service company</option>
+              <option>Company automating its own operations</option>
+              <option>Other</option>
+            </select>
+            <p class="field__error" id="p-type-error" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="p-message">What would you like to model? <span class="field__opt">(optional)</span></label>
+            <textarea class="field__input field__textarea" id="p-message" name="message" rows="3"></textarea>
+          </div>
+          <div class="field field--trap" aria-hidden="true">
+            <label for="p-gotcha">Leave this empty</label>
+            <input id="p-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+        <p class="modal__error" role="alert" hidden></p>
+        <div class="modal__actions">
+          <button class="button button--primary" type="submit">Send request</button>
+        </div>
+      </form>
+    </div>
+    <div class="modal__done" data-modal-done role="status" hidden>
+      <h2 class="modal__title">Thank you</h2>
+      <p class="modal__desc" data-done-text></p>
+      <div class="modal__actions"><button class="button button--ghost" type="button" data-modal-close>Close</button></div>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="modal-waitlist" aria-labelledby="modal-waitlist-title" aria-describedby="modal-waitlist-desc">
+    <button class="modal__close" type="button" data-modal-close aria-label="Close">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal__body" data-modal-body>
+      <p class="section-head__kicker">Waitlist</p>
+      <h2 class="modal__title" id="modal-waitlist-title">Get on the waitlist</h2>
+      <p class="modal__desc" id="modal-waitlist-desc">Be among the first to hear when Craftal opens to more teams. We only email you about Craftal.</p>
+      <form class="modal__form" data-form="waitlist" action="https://formspree.io/f/mgvygdvj" method="POST" novalidate>
+          <div class="field">
+            <label class="field__label" for="w-email">Work email <span class="field__req" aria-hidden="true">*</span></label>
+            <input class="field__input" id="w-email" name="email" type="email" autocomplete="email" required>
+            <p class="field__error" id="w-email-error" hidden></p>
+          </div>
+        <div class="modal__row">
+          <div class="field">
+            <label class="field__label" for="w-name">Name <span class="field__opt">(optional)</span></label>
+            <input class="field__input" id="w-name" name="name" type="text" autocomplete="name">
+            <p class="field__error" id="w-name-error" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="w-company">Company <span class="field__opt">(optional)</span></label>
+            <input class="field__input" id="w-company" name="company" type="text" autocomplete="organization">
+            <p class="field__error" id="w-company-error" hidden></p>
+          </div>
+        </div>
+          <div class="field field--trap" aria-hidden="true">
+            <label for="w-gotcha">Leave this empty</label>
+            <input id="w-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+        <p class="modal__error" role="alert" hidden></p>
+        <div class="modal__actions">
+          <button class="button button--primary" type="submit">Join the waitlist</button>
+        </div>
+      </form>
+    </div>
+    <div class="modal__done" data-modal-done role="status" hidden>
+      <h2 class="modal__title">You're on the list</h2>
+      <p class="modal__desc" data-done-text></p>
+      <div class="modal__actions"><button class="button button--ghost" type="button" data-modal-close>Close</button></div>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
