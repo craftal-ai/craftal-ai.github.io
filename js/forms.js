@@ -8,7 +8,7 @@
 // Formspree's own errors are shown next to the matching field. A form without an action
 // falls back to opening the visitor's email app, addressed to CONTACT_EMAIL.
 
-const CONTACT_EMAIL = 'hello@craftal.app'; // placeholder address: replace with a real Craftal mailbox before launch
+const CONTACT_EMAIL = 'gilberto@gmedrano.com';
 
 const SUBJECTS = {
   partner: 'Craftal: design partner request',
